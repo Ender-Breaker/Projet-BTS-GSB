@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Intranet GSB : application de gestion des frais des visiteurs médicaux.">
+    <title>GSB - Gestion des frais</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================================
+         EN-TÊTE
+         ============================================================ -->
+    <header class="entete">
+        <div class="conteneur entete-contenu">
+
+            <!-- Logo / nom du laboratoire -->
+            <a href="index.html" class="logo">
+                <span class="logo-sigle">GSB</span>
+                <span class="logo-nom">Galaxy Swiss Bourdin</span>
+            </a>
+
+            <!-- Navigation principale -->
+            <nav class="navigation" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="index.html" class="actif">Accueil</a></li>
+                    <li><a href="#laboratoire">Le laboratoire</a></li>
+                    <li><a href="#application">L'application</a></li>
+                </ul>
+            </nav>
+
+            <!-- ====================================================
+                 EMPLACEMENT RÉSERVÉ : BOUTON DE CONNEXION
+                 ----------------------------------------------------
+                 Zone vide prévue pour le bouton de connexion.
+                 Le style est déjà prêt dans style.css
+                 (.zone-connexion et .bouton-connexion).
+                 Exemple à décommenter quand la page de connexion
+                 existera :
+
+                 <a href="connexion.php" class="bouton-connexion">Se connecter</a>
+                 ==================================================== -->
+            <div class="zone-connexion" id="zone-connexion">
+                <!-- Bouton de connexion ici -->
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ============================================================
+             BANDEAU D'ACCUEIL
+             ============================================================ -->
+        <section class="bandeau">
+            <div class="conteneur">
+                <h1>Gestion des frais</h1>
+                <p class="bandeau-texte">
+                    L'application interne de Galaxy Swiss Bourdin pour saisir,
+                    suivre et valider les frais engagés par les visiteurs médicaux.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             PRÉSENTATION DU LABORATOIRE
+             ============================================================ -->
+        <section class="section" id="laboratoire">
+            <div class="conteneur">
+                <h2>Le laboratoire GSB</h2>
+                <p>
+                    Galaxy Swiss Bourdin est né de la fusion entre le géant américain
+                    Galaxy, spécialisé dans les médicaments génériques, et le conglomérat
+                    européen Swiss Bourdin. Le siège administratif et commercial
+                    est situé à Paris.
+                </p>
+                <p>
+                    Les visiteurs médicaux du laboratoire parcourent le territoire pour
+                    présenter les produits aux praticiens. Les frais engagés lors de ces
+                    visites (nuitées, repas, déplacements) sont remboursés chaque mois
+                    après validation par le service comptable.
+                </p>
+            </div>
+        </section>
+
+        <!-- ============================================================
+             L'APPLICATION : UN ESPACE PAR PROFIL
+             ============================================================ -->
+        <section class="section section-claire" id="application">
+            <div class="conteneur">
+                <div class="section-entete">
+                    <h2>L'application</h2>
+                    <p class="section-intro">
+                        Chaque utilisateur accède, après connexion, à l'espace correspondant à son profil.
+                    </p>
+                </div>
+
+                <div class="cartes">
+
+                    <article class="carte">
+                        <span class="carte-numero">01</span>
+                        <h3>Visiteurs médicaux</h3>
+                        <p>
+                            Saisir la fiche de frais du mois en cours (frais forfaitisés
+                            et hors forfait) et consulter l'historique de ses fiches.
+                        </p>
+                    </article>
+
+                    <article class="carte">
+                        <span class="carte-numero">02</span>
+                        <h3>Service comptable</h3>
+                        <p>
+                            Contrôler et valider les fiches de frais des visiteurs,
+                            puis suivre leur mise en paiement.
+                        </p>
+                    </article>
+
+                    <article class="carte">
+                        <span class="carte-numero">03</span>
+                        <h3>Administration</h3>
+                        <p>
+                            Gérer les comptes des visiteurs et la clôture
+                            des fiches de frais en fin de mois.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+         PIED DE PAGE
+         ============================================================ -->
+    <footer class="pied">
+        <div class="conteneur pied-contenu">
+
+            <div class="pied-gsb">
+                <p class="pied-titre">GSB - Galaxy Swiss Bourdin</p>
+                <p>Application de gestion des frais à usage interne.</p>
+            </div>
+
+            <!-- ====================================================
+                 EMPLACEMENT RÉSERVÉ : CRÉDITS DE L'ESN
+                 ----------------------------------------------------
+                 Zone prévue pour les crédits des développeurs de
+                 l'ESN. Style prêt dans style.css (.pied-credits).
+                 Exemple à décommenter et compléter :
+
+                 <p class="pied-titre">Réalisé par [Nom de l'ESN]</p>
+                 <ul>
+                     <li>Prénom Nom - Développeur</li>
+                     <li>Prénom Nom - Développeur</li>
+                 </ul>
+                 ==================================================== -->
+            <div class="pied-credits" id="credits">
+                <!-- Crédits de l'ESN ici -->
+            </div>
+
+        </div>
+
+        <div class="pied-bas">
+            <p>&copy; 2026 Galaxy Swiss Bourdin. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

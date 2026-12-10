@@ -1,0 +1,332 @@
+/* ==============================================================
+   GSB - Gestion des frais
+   Feuille de style principale
+   ============================================================== */
+
+/* --------------------------------------------------------------
+   1. Variables (couleurs, largeur)
+   -------------------------------------------------------------- */
+:root {
+    --bleu-fonce: #0b3c5d;
+    --bleu: #1d70a2;
+    --bleu-clair: #e8f1f8;
+    --vert: #2e9e6b;
+    --texte: #1f2933;
+    --texte-doux: #52606d;
+    --blanc: #ffffff;
+    --gris-fond: #f5f7fa;
+    --largeur-max: 1100px;
+    --hauteur-entete: 70px;
+}
+
+/* --------------------------------------------------------------
+   2. Base
+   -------------------------------------------------------------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--texte);
+    background-color: var(--blanc);
+    /* Le footer reste en bas même si la page est courte */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+    color: var(--bleu-fonce);
+}
+
+a {
+    color: var(--bleu);
+}
+
+.conteneur {
+    width: 100%;
+    max-width: var(--largeur-max);
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --------------------------------------------------------------
+   3. En-tête
+   -------------------------------------------------------------- */
+.entete {
+    background-color: var(--blanc);
+    border-bottom: 3px solid var(--bleu);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.entete-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: var(--hauteur-entete);
+}
+
+.logo {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo-sigle {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: var(--bleu-fonce);
+    letter-spacing: 2px;
+}
+
+.logo-nom {
+    font-size: 0.9em;
+    color: var(--texte-doux);
+}
+
+.navigation ul {
+    display: flex;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.navigation a {
+    color: var(--texte);
+    text-decoration: none;
+    padding: 5px 0;
+    border-bottom: 2px solid transparent;
+}
+
+.navigation a:hover,
+.navigation a.actif {
+    color: var(--bleu);
+    border-bottom-color: var(--bleu);
+}
+
+/* Emplacement réservé au bouton de connexion :
+   la largeur minimale garde la place même quand la zone est vide */
+.zone-connexion {
+    min-width: 150px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.bouton-connexion {
+    display: inline-block;
+    padding: 8px 20px;
+    background-color: var(--bleu);
+    color: var(--blanc);
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.bouton-connexion:hover {
+    background-color: var(--bleu-fonce);
+}
+
+/* --------------------------------------------------------------
+   4. Bandeau d'accueil
+   -------------------------------------------------------------- */
+.bandeau {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--bleu));
+    color: var(--blanc);
+    padding: 80px 0;
+    text-align: center;
+}
+
+.bandeau h1 {
+    margin: 0 0 15px;
+    font-size: 2.6em;
+    color: var(--blanc);
+}
+
+.bandeau-texte {
+    max-width: 650px;
+    margin: 0 auto;
+    font-size: 1.15em;
+}
+
+/* --------------------------------------------------------------
+   5. Sections de contenu
+   -------------------------------------------------------------- */
+.section {
+    padding: 60px 0;
+}
+
+.section h2 {
+    margin-top: 0;
+    font-size: 1.9em;
+}
+
+.section-claire {
+    background-color: var(--blanc);
+    border-top: 1px solid #e4e7eb;
+}
+
+/* En-tête de section : titre à gauche, introduction à droite */
+.section-entete {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: end;
+    margin-bottom: 50px;
+}
+
+.section-entete h2 {
+    margin: 0;
+}
+
+.section-intro {
+    margin: 0;
+    color: var(--texte-doux);
+}
+
+/* Profils : colonnes séparées par un simple filet, sans ombre */
+.cartes {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--texte);
+}
+
+.carte {
+    padding: 28px 32px 8px 0;
+}
+
+.carte + .carte {
+    padding-left: 32px;
+    border-left: 1px solid #e4e7eb;
+}
+
+.carte-numero {
+    display: block;
+    margin-bottom: 18px;
+    font-size: 0.8em;
+    letter-spacing: 1px;
+    color: var(--bleu);
+}
+
+.carte h3 {
+    margin: 0 0 12px;
+    font-size: 1.15em;
+    font-weight: 600;
+    color: var(--texte);
+}
+
+.carte p {
+    margin: 0;
+    font-size: 0.95em;
+    color: var(--texte-doux);
+}
+
+/* --------------------------------------------------------------
+   6. Pied de page
+   -------------------------------------------------------------- */
+.pied {
+    background-color: var(--bleu-fonce);
+    color: var(--bleu-clair);
+    font-size: 0.95em;
+}
+
+.pied-contenu {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.pied-contenu p {
+    margin: 0 0 8px;
+}
+
+.pied-titre {
+    font-weight: bold;
+    color: var(--blanc);
+}
+
+/* Emplacement réservé aux crédits de l'ESN :
+   hauteur et largeur minimales pour garder la place */
+.pied-credits {
+    min-width: 250px;
+    min-height: 80px;
+}
+
+.pied-credits ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pied-bas {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.85em;
+}
+
+.pied-bas p {
+    margin: 0;
+}
+
+/* --------------------------------------------------------------
+   7. Adaptation aux petits écrans
+   -------------------------------------------------------------- */
+@media (max-width: 800px) {
+    .entete-contenu {
+        flex-wrap: wrap;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .logo-nom {
+        display: none;
+    }
+
+    .section-entete {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .cartes {
+        grid-template-columns: 1fr;
+    }
+
+    .carte,
+    .carte + .carte {
+        padding: 22px 0;
+        border-left: none;
+    }
+
+    .carte + .carte {
+        border-top: 1px solid #e4e7eb;
+    }
+
+    .pied-contenu {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .bandeau {
+        padding: 50px 0;
+    }
+
+    .bandeau h1 {
+        font-size: 2em;
+    }
+}
