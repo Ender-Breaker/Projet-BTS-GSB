@@ -38,9 +38,13 @@ body {
     display: flex;
     flex-direction: column;
 }
+table { border-collapse: collapse; font-family: sans-serif; }
+th, td { border: 1px solid #ccc; padding: 8px; text-align: center; }
+th { background-color: #f2f2f2; }
 
 main {
     flex: 1;
+    
 }
 
 h1, h2, h3 {
@@ -260,8 +264,7 @@ a {
     color: var(--blanc);
 }
 
-/* Emplacement réservé aux crédits de l'ESN :
-   hauteur et largeur minimales pour garder la place */
+/* Crédits de l'ESN */
 .pied-credits {
     min-width: 250px;
     min-height: 80px;
@@ -271,6 +274,26 @@ a {
     margin: 0;
     padding: 0;
     list-style: none;
+}
+
+.pied-credits li {
+    margin-bottom: 4px;
+}
+
+/* Rôle affiché à côté du nom, en plus discret */
+.pied-credits li span {
+    margin-left: 6px;
+    font-size: 0.85em;
+    opacity: 0.7;
+}
+
+.pied-contact {
+    margin-top: 12px;
+    font-size: 0.9em;
+}
+
+.pied-contact a {
+    color: var(--blanc);
 }
 
 .pied-bas {
