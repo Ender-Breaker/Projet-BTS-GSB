@@ -352,3 +352,86 @@ a {
         font-size: 2em;
     }
 }
+
+
+/* --------------------------------------------------------------
+   8. Connexion
+   -------------------------------------------------------------- */
+.boite-connexion {
+    max-width: 420px;
+}
+
+.formulaire {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.formulaire input {
+    padding: 10px;
+    border: 1px solid #cbd2d9;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.formulaire input:focus {
+    outline: 2px solid var(--turquoise);
+    border-color: var(--turquoise);
+}
+
+.formulaire button {
+    margin-top: 12px;
+    border: none;
+    cursor: pointer;
+    font: inherit;
+    font-weight: bold;
+}
+
+.message-erreur {
+    padding: 10px 14px;
+    border-left: 4px solid #c0392b;
+    background-color: #fdecea;
+    color: #8e2a20;
+}
+
+/* --------------------------------------------------------------
+   9. Espaces connectés (administrateur)
+   -------------------------------------------------------------- */
+:root {
+    --turquoise: #1ca7a8;
+}
+
+.utilisateur {
+    margin-right: 12px;
+    align-self: center;
+    color: var(--texte-doux);
+}
+
+.zone-connexion .utilisateur + .bouton-connexion {
+    white-space: nowrap;
+}
+
+.bandeau-admin {
+    background: linear-gradient(135deg, var(--bleu-fonce), var(--turquoise));
+    padding: 50px 0;
+}
+
+/* Carte cliquable : toute la carte est un lien */
+.carte-lien {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    border-top: 3px solid transparent;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.carte-lien:hover,
+.carte-lien:focus {
+    background-color: var(--gris-fond);
+    border-top-color: var(--turquoise);
+}
+
+.carte-lien:hover h3 {
+    color: var(--bleu-fonce);
+}
